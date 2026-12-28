@@ -1,3 +1,7 @@
+"use client";
+
+import Link from "next/link";
+import { capture } from "@/components/analytics";
 import { price, type Plan } from "@/lib/shop";
 
 /** The coffee plans side by side. */
@@ -15,6 +19,13 @@ export function PlanTable({ plans }: { plans: Plan[] }) {
             <li>{plan.suits}</li>
             <li>Roasted the week it leaves</li>
           </ul>
+          <Link
+            className="button"
+            href={`/checkout?plan=${plan.id}`}
+            onClick={() => capture("plan_selected", { plan_id: plan.id })}
+          >
+            Choose {plan.name}
+          </Link>
         </section>
       ))}
     </div>
