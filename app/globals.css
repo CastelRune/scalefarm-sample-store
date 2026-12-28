@@ -1,0 +1,141 @@
+:root {
+  --ink: #2b2118;
+  --muted: #6d5f52;
+  --paper: #fbf7f1;
+  --line: #e2d6c6;
+  --accent: #8a4b1f;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.55 system-ui, sans-serif;
+}
+a {
+  color: inherit;
+}
+header,
+main,
+footer {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 20px;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+nav {
+  display: flex;
+  gap: 16px;
+}
+.brand {
+  font-weight: 700;
+  text-decoration: none;
+}
+footer,
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 560px 400px;
+  gap: 40px;
+  align-items: center;
+  padding: 40px 0;
+}
+.hero h1 {
+  font-size: 56px;
+  line-height: 1.05;
+  margin: 0 0 16px;
+}
+.hero img {
+  width: 400px;
+}
+.grid,
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 300px);
+  gap: 20px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  text-decoration: none;
+}
+.card h2 {
+  margin: 0;
+}
+.card ul {
+  margin: 0;
+  padding-left: 18px;
+}
+.price {
+  font-weight: 700;
+}
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.product {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.photo {
+  width: 100%;
+}
+.hidden {
+  display: none;
+}
+.thumbs {
+  display: flex;
+  gap: 8px;
+}
+.thumbs button {
+  padding: 4px;
+  border: 1px solid var(--line);
+  background: #fff;
+  cursor: pointer;
+}
+.thumbs img {
+  width: 64px;
+  display: block;
+}
+.form {
+  max-width: 480px;
+  gap: 16px;
+}
+.form label {
+  display: grid;
+  gap: 4px;
+  font-weight: 600;
+}
+.form input,
+.form textarea {
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+}
+.error {
+  color: #a3261c;
+}
